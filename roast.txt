@@ -1,0 +1,1 @@
+JavaScript: the only language where adding a number to a string gives you a string, subtracting gives you a number, and both are your fault.
